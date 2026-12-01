@@ -481,8 +481,6 @@ public class Main {
             setBackground(Color.BLACK);
             setFocusable(true);
             backlog.add(characterName + "\u3000" + message);
-            items.add("\u53e4\u3044\u9375");
-            items.add("\u6708\u306e\u6b20\u7247");
             addMouseListener(new MouseAdapter() {
                 @Override
                 public void mouseClicked(MouseEvent e) {

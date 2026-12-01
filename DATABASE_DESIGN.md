@@ -112,7 +112,7 @@ erDiagram
 | `item_id` | INTEGER | PK、FK | アイテムID |
 | `display_order` | INTEGER | 0 以上、セッション内で一意 | 一覧の表示順 |
 
-主キーは `(session_id, item_id)`、表示順は `UNIQUE (session_id, display_order)` とします。初期状態は「古い鍵」を 0、「月の欠片」を 1 とします。同一アイテムは1件のみ保持し、数量は管理しません。
+主キーは `(session_id, item_id)`、表示順は `UNIQUE (session_id, display_order)` とします。初期状態では所持アイテムを登録しません。同一アイテムは1件のみ保持し、数量は管理しません。
 
 ### 4.4 `backlog_entry`（会話履歴）
 
