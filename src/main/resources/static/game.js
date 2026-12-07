@@ -21,6 +21,7 @@
   $('start').onclick = () => { state = { ...initial }; showScreen('game'); animate(); };
   $('title-load').onclick = load; $('load').onclick = load; $('save').onclick = save;
   $('open-settings').onclick = () => { showScreen('settings'); settingsChanged(); };
+  $('close-game').onclick = () => { window.close(); modal('閉じる', 'ブラウザのタブを閉じて終了してください。'); };
   $('settings-back').onclick = () => { clearInterval(previewTimer); showScreen('title'); };
   $('items').onclick = () => modal('ITEMS', 'アイテムはありません。');
   $('backlog').onclick = () => modal('バックログ', `${state.characterName}　${state.message}`);
